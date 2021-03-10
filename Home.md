@@ -19,7 +19,7 @@ https://area.autodesk.com/downloads/rebel-pack-040/
 
 This is the Bifrost Compounds library.  
 
-Append your BIFROST_LIB_CONFIG_FILES variable to point to the plugin_config.json file
+Append your `${BIFROST_LIB_CONFIG_FILES}` variable to point to the `bifrost-dl-core/Compounds/plugin_config.json` file
 
 ## Development Board
 
