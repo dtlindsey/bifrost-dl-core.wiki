@@ -1,10 +1,12 @@
-### [Bifrost Graphs](https://github.com/dtlindsey/bifrost-dl-core/tree/main/Compounds/graphs)
+## [Bifrost Graphs](https://github.com/dtlindsey/bifrost-dl-core/tree/main/Compounds/graphs)
 
 These are graphs you can import using the Bifrost Browser.
 
 To use these graphs, user needs to set `${DL_CORE_GRAPHS_DIR}` variable in their application to point to the `bifrost-dl-core/Compounds/graphs`.
 
-### [Maya Files](https://github.com/dtlindsey/bifrost-dl-core/tree/main/maya)
+***
+
+## [Maya Files](https://github.com/dtlindsey/bifrost-dl-core/tree/main/maya)
 
 This is where the Maya scripts and example files live.  These are Maya 2019 files.
 
