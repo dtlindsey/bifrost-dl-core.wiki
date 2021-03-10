@@ -41,6 +41,6 @@ Append your PYTHONPATH in maya to point to the python directory in here.
    
 2. Expand weight volumes.
 
-## License
+## [License](https://github.com/dtlindsey/bifrost-dl-core/blob/main/LICENSE)
 
 I tried to make sure this package is as free and open for use as possible, so I'm using the MIT license.  If there are questions, please contact me about license questions.
