@@ -13,9 +13,7 @@ Rebel Pack needed, currently using 0.4.0
 
 https://area.autodesk.com/downloads/rebel-pack-040/
 
-## Repo Structure
-
-### `Compounds`
+## Compounds
 
 This is the Bifrost Compounds library.  
 
@@ -28,3 +26,7 @@ Append your `${BIFROST_LIB_CONFIG_FILES}` variable to point to the `bifrost-dl-c
 ## [License](https://github.com/dtlindsey/bifrost-dl-core/blob/main/LICENSE)
 
 I tried to make sure this package is as free and open for use as possible, so I'm using the MIT license.  If there are questions, please contact me about license questions.
+
+***
+
+# [Example Files](https://github.com/dtlindsey/bifrost-dl-core/wiki/Repo-Example-Files)
